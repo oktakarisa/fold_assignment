@@ -1,0 +1,24 @@
+﻿# Paper Folding Assignment
+
+Files:
+- problem1_exponent.py  : exponentiation method + conversion to km
+- problem3_loop.py      : for-loop doubling method
+- problem4_timing.py    : timing comparison (REPEATS adjustable)
+- problem5_6_7_plots.ipynb : notebook with list recording and 3 plots
+- outputs.txt           : copy of key printed outputs
+- plots/                : saved plot images
+
+How to run:
+1. Install requirements: `pip install -r requirements.txt`
+2. Run:
+   - `python problem1_exponent.py`
+   - `python problem3_loop.py`
+   - `python problem4_timing.py`
+3. Open the notebook:
+   - `jupyter notebook problem5_6_7_plots.ipynb`
+
+Expected key outputs:
+- Thickness after 43 folds: ~703,687,441.77664 m (703,687.44 km)
+
+Author: Your Name
+Date: YYYY-MM-DD

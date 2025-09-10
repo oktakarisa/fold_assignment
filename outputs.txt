@@ -1,0 +1,10 @@
+Thickness after 43 folds: 703687441.776640 m (703687.44 km)
+Yes — it reaches or exceeds the Moon (384400 km).
+
+Thickness after 43 folds (loop): 703687441.776640 m (703687.44 km)
+Matches exponentiation result: True
+
+Exponentiation method (10000 repeats): 0.000752 s
+Loop method (10000 repeats): 0.049072 s
+Ratio (loop/exp): 65.28
+
